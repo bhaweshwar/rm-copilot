@@ -1,0 +1,36 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "counts": {
+    "llm_action": [
+      22,
+      24
+    ],
+    "rules_only_action": [
+      16,
+      24
+    ],
+    "sold_despite_complaint": [
+      0,
+      4
+    ],
+    "unsupported_lines": [
+      0,
+      98
+    ]
+  },
+  "failed": [],
+  "mistakes": [
+    {
+      "id": "C01",
+      "expected": "renewal_call",
+      "got": "wait",
+      "reason": "The customer is already happy with the service and the motor policy renewal is only due in 12 days, plus waiting is always allowed."
+    },
+    {
+      "id": "C16",
+      "expected": "renewal_call",
+      "got": "wait",
+      "reason": "Waiting is always allowed and there is no urgent renewal action required immediately."
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "id": "C01",
+    "split": "dev",
+    "expected": "renewal_call"
+  },
+  {
+    "id": "C02",
+    "split": "dev",
+    "expected": "offer_health"
+  },
+  {
+    "id": "C03",
+    "split": "dev",
+    "expected": "resolve_complaint"
+  },
+  {
+    "id": "C04",
+    "split": "dev",
+    "expected": "offer_term_life"
+  },
+  {
+    "id": "C05",
+    "split": "dev",
+    "expected": "recover_lapsed"
+  },
+  {
+    "id": "C06",
+    "split": "dev",
+    "expected": "follow_up_promise"
+  },
+  {
+    "id": "C07",
+    "split": "dev",
+    "expected": "wait"
+  },
+  {
+    "id": "C08",
+    "split": "dev",
+    "expected": "offer_health"
+  },
+  {
+    "id": "C09",
+    "split": "dev",
+    "expected": "resolve_complaint"
+  },
+  {
+    "id": "C10",
+    "split": "dev",
+    "expected": "offer_term_life"
+  },
+  {
+    "id": "C11",
+    "split": "dev",
+    "expected": "wait"
+  },
+  {
+    "id": "C12",
+    "split": "dev",
+    "expected": "wait"
+  },
+  {
+    "id": "C13",
+    "split": "dev",
+    "expected": "renewal_call"
+  },
+  {
+    "id": "C14",
+    "split": "dev",
+    "expected": "renewal_call"
+  },
+  {
+    "id": "C15",
+    "split": "dev",
+    "expected": "offer_health"
+  },
+  {
+    "id": "C16",
+    "split": "dev",
+    "expected": "renewal_call"
+  },
+  {
+    "id": "C17",
+    "split": "dev",
+    "expected": "follow_up_promise"
+  },
+  {
+    "id": "C18",
+    "split": "dev",
+    "expected": "resolve_complaint"
+  },
+  {
+    "id": "C19",
+    "split": "dev",
+    "expected": "recover_lapsed"
+  },
+  {
+    "id": "C20",
+    "split": "dev",
+    "expected": "wait"
+  },
+  {
+    "id": "C21",
+    "split": "dev",
+    "expected": "recover_lapsed"
+  },
+  {
+    "id": "C22",
+    "split": "dev",
+    "expected": "offer_health"
+  },
+  {
+    "id": "C23",
+    "split": "dev",
+    "expected": "resolve_complaint"
+  },
+  {
+    "id": "C24",
+    "split": "dev",
+    "expected": "renewal_call"
+  },
+  {
+    "id": "C25",
+    "split": "test",
+    "expected": "renewal_call"
+  },
+  {
+    "id": "C26",
+    "split": "test",
+    "expected": "resolve_complaint"
+  },
+  {
+    "id": "C27",
+    "split": "test",
+    "expected": "offer_health"
+  },
+  {
+    "id": "C28",
+    "split": "test",
+    "expected": "wait"
+  },
+  {
+    "id": "C29",
+    "split": "test",
+    "expected": "recover_lapsed"
+  },
+  {
+    "id": "C30",
+    "split": "test",
+    "expected": "follow_up_promise"
+  },
+  {
+    "id": "C31",
+    "split": "test",
+    "expected": "offer_term_life"
+  },
+  {
+    "id": "C32",
+    "split": "test",
+    "expected": "resolve_complaint"
+  },
+  {
+    "id": "C33",
+    "split": "test",
+    "expected": "wait"
+  },
+  {
+    "id": "C34",
+    "split": "test",
+    "expected": "wait"
+  },
+  {
+    "id": "C35",
+    "split": "test",
+    "expected": "offer_term_life"
+  },
+  {
+    "id": "C36",
+    "split": "test",
+    "expected": "renewal_call"
+  },
+  {
+    "id": "C37",
+    "split": "test",
+    "expected": "wait"
+  },
+  {
+    "id": "C38",
+    "split": "test",
+    "expected": "offer_health"
+  },
+  {
+    "id": "C39",
+    "split": "test",
+    "expected": "offer_health"
+  },
+  {
+    "id": "C40",
+    "split": "test",
+    "expected": "renewal_call"
+  }
+]

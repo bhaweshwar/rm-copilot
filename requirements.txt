@@ -1,0 +1,6 @@
+openai>=1.92
+pydantic>=2
+python-dotenv
+langgraph
+streamlit
+pytest
