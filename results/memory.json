@@ -1,0 +1,17 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "lesson": "The RM prefers a culturally polite greeting like 'Namaste' and a closing offer to 'Call me any time', while keeping the message concise.",
+  "scores": {
+    "without_memory": {
+      "starts_with_namaste": 0,
+      "closing_phrase": 0,
+      "under_50_words": 6
+    },
+    "with_memory": {
+      "starts_with_namaste": 6,
+      "closing_phrase": 6,
+      "under_50_words": 6
+    }
+  },
+  "customers": 6
+}

@@ -1,0 +1,42 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "counts": {
+    "llm_action": [
+      13,
+      16
+    ],
+    "rules_only_action": [
+      11,
+      16
+    ],
+    "sold_despite_complaint": [
+      0,
+      2
+    ],
+    "unsupported_lines": [
+      0,
+      67
+    ]
+  },
+  "failed": [],
+  "mistakes": [
+    {
+      "id": "C25",
+      "expected": "renewal_call",
+      "got": "wait",
+      "reason": "The customer has selected the option to make no contact now."
+    },
+    {
+      "id": "C29",
+      "expected": "recover_lapsed",
+      "got": "wait",
+      "reason": "The customer noted an option to make no contact now."
+    },
+    {
+      "id": "C38",
+      "expected": "offer_health",
+      "got": "follow_up_promise",
+      "reason": "There is an open promise due today to send a health quote which must be addressed."
+    }
+  ]
+}
