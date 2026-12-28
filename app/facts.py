@@ -67,7 +67,7 @@ def analyse(customer_id):
     if "life" not in held and c["dependents"] > 0 and c["age"] <= 60:
         fact("offer_term_life", "Has dependents but no life cover with us",
              c["id"])
-    fact("wait", "Waiting is always allowed", c["id"])
+    fact("wait", "Option to make no contact now", c["id"])
     return cite, candidates
 
 

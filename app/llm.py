@@ -70,8 +70,10 @@ def plan(cite, candidates) -> dict:
         "2. ranked: every candidate action, best first, each with a one "
         "sentence reason. Notes can make a candidate pointless, for example "
         "the car was sold, cover exists elsewhere, or the customer asked us to "
-        "wait. Rank those below the others, including below wait. Choose wait "
-        "first only if no other action would help the customer now.\n"
+        "wait. Rank those below the others, including below wait. A renewal in "
+        "the candidates is due now, so a happy customer or days remaining is "
+        "not a reason to wait. Choose wait first only if no other action would "
+        "help the customer now.\n"
         "3. brief: 3 to 5 short lines the RM should know. sources lists the "
         "ids that support the line. Copy numbers and dates exactly as "
         "written in the records and do not calculate new ones.",
